@@ -231,8 +231,10 @@ export default class RightBar extends React.Component<
                     href={buildCBioPortalPageUrl('/installations')}
                     target={'_blank'}
                     style={{ display: 'block' }}
+                    aria-label="View all cBioPortal installations (opens in a new tab)"
                 >
                     <iframe
+                        title="Map of cBioPortal installations worldwide"
                         frameBorder="0"
                         width={300}
                         scrolling="no"
