@@ -62,7 +62,8 @@ export default function parseNews(html: string) {
                     margin: '10px 0',
                 });
                 // Remove the "image" alt text that doesn't add value
-                if ($img.attr('alt') === 'image') {
+                const alt = $img.attr('alt');
+                if (alt === undefined || alt === 'image') {
                     $img.attr('alt', '');
                 }
             });
